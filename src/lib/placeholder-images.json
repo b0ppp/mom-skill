@@ -1,0 +1,100 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A group of diverse women collaborating and smiling.",
+      "imageUrl": "https://images.unsplash.com/photo-1524601500432-1e1a4c71d692?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3b21lbiUyMGNvbW11bml0eXxlbnwwfHx8fDE3NjI4NzEyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "women community"
+    },
+    {
+      "id": "feature-1",
+      "description": "A woman working on a laptop from her home office.",
+      "imageUrl": "https://images.unsplash.com/photo-1499914485622-a88fac536970?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMGxhcHRvcHxlbnwwfHx8fDE3NjI4NzEyMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman laptop"
+    },
+    {
+      "id": "feature-2",
+      "description": "A person teaching a small group in a workshop setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1733758283615-224f76ab0792?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b3Jrc2hvcCUyMGxlYXJuaW5nfGVufDB8fHx8MTc2MjkzOTk3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "workshop learning"
+    },
+    {
+      "id": "feature-3",
+      "description": "People having a discussion in a friendly community meetup.",
+      "imageUrl": "https://images.unsplash.com/photo-1531058020387-3be344556be6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29tbXVuaXR5JTIwbWVldGluZ3xlbnwwfHx8fDE3NjI5MTU1NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "community meeting"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Portrait of a smiling middle-aged woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzYyODY1MTk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "job-1",
+      "description": "Handmade crafts on a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1735380673311-a21b6fb610cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoYW5kbWFkZSUyMGNyYWZ0c3xlbnwwfHx8fDE3NjI5Mzk5NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "handmade crafts"
+    },
+    {
+      "id": "job-2",
+      "description": "A person typing on a laptop.",
+      "imageUrl": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkYXRhJTIwZW50cnl8ZW58MHx8fHwxNzYyODU5NjIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data entry"
+    },
+    {
+      "id": "job-3",
+      "description": "Freshly baked cakes and pastries.",
+      "imageUrl": "https://images.unsplash.com/photo-1670843840225-2ffcaf483c01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiYWtpbmclMjBjYWtlfGVufDB8fHx8MTc2MjkzOTk3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baking cake"
+    },
+    {
+      "id": "workshop-1",
+      "description": "A person holding a smartphone showing a social media app.",
+      "imageUrl": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkaWdpdGFsJTIwbWFya2V0aW5nfGVufDB8fHx8MTc2Mjg4MDkzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital marketing"
+    },
+    {
+      "id": "workshop-2",
+      "description": "Various fabrics and sewing tools.",
+      "imageUrl": "https://images.unsplash.com/photo-1612105644018-9a076d9c2a1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZXdpbmclMjBjcmFmdHxlbnwwfHx8fDE3NjI5Mzk5NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sewing craft"
+    },
+    {
+      "id": "workshop-3",
+      "description": "Close-up of a person's hands as they are writing in a notebook.",
+      "imageUrl": "https://images.unsplash.com/photo-1617575521317-d2974f3b56d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmVhdGl2ZSUyMHdyaXRpbmd8ZW58MHx8fHwxNzYyOTM5OTc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "creative writing"
+    },
+    {
+      "id": "user-1",
+      "description": "Avatar for a user named Anita.",
+      "imageUrl": "https://images.unsplash.com/photo-1750535135451-7c20e24b60c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBhdmF0YXJ8ZW58MHx8fHwxNzYyODQ2MTgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person avatar"
+    },
+    {
+      "id": "user-2",
+      "description": "Avatar for a user named Bunga.",
+      "imageUrl": "https://images.unsplash.com/photo-1639149888905-fb39731f2e6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBhdmF0YXJ8ZW58MHx8fHwxNzYyODQ2MTgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person avatar"
+    },
+    {
+      "id": "user-3",
+      "description": "Avatar for a user named Citra.",
+      "imageUrl": "https://images.unsplash.com/photo-1750535135451-7c20e24b60c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBhdmF0YXJ8ZW58MHx8fHwxNzYyODQ2MTgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person avatar"
+    },
+    {
+      "id": "user-4",
+      "description": "Avatar for a user named Diana.",
+      "imageUrl": "https://images.unsplash.com/photo-1623582854588-d60de57fa33f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBhdmF0YXJ8ZW58MHx8fHwxNzYyODQ2MTgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person avatar"
+    },
+    {
+      "id": "user-5",
+      "description": "Avatar for a user named Elara.",
+      "imageUrl": "https://images.unsplash.com/photo-1594616838951-c155f8d978a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBhdmF0YXJ8ZW58MHx8fHwxNzYyODQ2MTgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person avatar"
+    }
+  ]
+}
